@@ -7,4 +7,7 @@ About Me
 Projects:
   ## Projects- Git Basics
 
+Projects:
+  ## Projects- DevOps Lab 1
 
+EOP
